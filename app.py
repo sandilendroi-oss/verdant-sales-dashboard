@@ -16,6 +16,15 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+company_name = st.sidebar.text_input(
+    "Company name",
+    value="Verdant",
+    max_chars=50,
+).strip()
+
+if not company_name:
+    company_name = "Verdant"
+    
 # --------------------------------------------------
 # Styling
 # --------------------------------------------------
