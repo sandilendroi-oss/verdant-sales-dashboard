@@ -7,7 +7,7 @@ from datetime import datetime
 # --------------------------------------------------
 # Page configuration
 # --------------------------------------------------
-company_name = "Verdant"
+company_name = "YOUR COMPANY NAME"
 
 st.set_page_config(
     page_title=f"{company_name} Sales Dashboard",
@@ -385,7 +385,7 @@ st.sidebar.markdown("### 📥 Export Data")
 st.sidebar.download_button(
     "Download filtered CSV",
     filtered_df.to_csv(index=False).encode("utf-8"),
-    file_name="verdant_sales_filtered.csv",
+    file_name=f"{company_name.lower().replace(' ', '_')}_sales_filtered.csv",
     mime="text/csv",
 )
 
@@ -406,7 +406,7 @@ if filtered_df.empty:
 # Header and KPIs
 # --------------------------------------------------
 st.markdown(
-    '<div class="dashboard-title">🌱 Verdant Sales Intelligence</div>',
+    f'<div class="dashboard-title">🌱 {company_name} Sales Intelligence</div>',
     unsafe_allow_html=True,
 )
 
@@ -657,7 +657,7 @@ st.markdown("---")
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    st.caption("🌿 Verdant Sales Intelligence")
+    st.caption(f"🌿 {company_name} Sales Intelligence")
 
 with col2:
     st.caption(f"📊 Showing {len(filtered_df):,} filtered records")
