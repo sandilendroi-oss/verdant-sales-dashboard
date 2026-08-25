@@ -7,8 +7,10 @@ from datetime import datetime
 # --------------------------------------------------
 # Page configuration
 # --------------------------------------------------
+company_name = "Verdant"
+
 st.set_page_config(
-    page_title="Verdant Sales Dashboard",
+    page_title=f"{company_name} Sales Dashboard",
     page_icon="🌿",
     layout="wide",
     initial_sidebar_state="expanded",
